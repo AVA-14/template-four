@@ -1,0 +1,59 @@
+.cl-red {
+    color: #f44336;
+}
+.cl-blue {
+    color: #0075ff;
+}
+.cl-green {
+    color: #22c55e;
+}
+.cl-orange {
+    color: #f59e0b;
+}
+.bg-red {
+    background-color: #f44336;
+}
+.bg-blue {
+    background-color: #0075ff;
+}
+.bg-green {
+    background-color: #22c55e;
+}
+.bg-orange {
+    background-color: #f59e0b;
+}
+.bg-twitter {
+    background-color: #1da1f2;
+}
+.bg-face {
+    background-color: #1877f2;
+}
+.bg-youtube {
+    background-color: #ff0000;
+}
+.bg-linkedin {
+    background-color: #0077b5;
+}
+.cl-twitter {
+    color: #1da1f2;
+}
+.cl-face {
+    color: #1877f2;
+}
+.cl-youtube {
+    color: #ff0000;
+}
+.cl-linkedin {
+    color: #0077b5;
+}
+.btn-shape {
+    padding: 5px 10px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: var(--main-border-rad);
+    -webkit-border-radius: var(--main-border-rad);
+    -moz-border-radius: var(--main-border-rad);
+    -ms-border-radius: var(--main-border-rad);
+    -o-border-radius: var(--main-border-rad);
+}
